@@ -1,0 +1,5 @@
+# fweber-cli/docker-stacks
+build/
+.env.local
+.env
+data/
